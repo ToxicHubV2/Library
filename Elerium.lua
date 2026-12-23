@@ -1,4 +1,4 @@
-local a={main_color=Color3.fromRGB(41, 74, 122), min_size=Vector2.new(400, 300), toggle_key=Enum.KeyCode.RightShift, can_resize=true} do
+local a={main_color=Color3.fromRGB(0, 0, 0), min_size=Vector2.new(400, 300), toggle_key=Enum.KeyCode.RightShift, can_resize=true} do
     local b=game:GetService("CoreGui"):FindFirstChild("imgui")
     if b then
         b:Destroy()
